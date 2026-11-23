@@ -19,6 +19,7 @@ concurrency:
 jobs:
   test:
     timeout-minutes: 60
+    # erlef/setup-beam@v1.20.4 doesn't know ubuntu-latest (26.04)
     runs-on: ubuntu-24.04
     env:
       MIX_ENV: test
