@@ -1,5 +1,5 @@
 defmodule LiveDebugger.E2E.ExceptionTraceTest do
-  use LiveDebugger.E2E.Case, async: true, parameterize: LiveDebugger.E2E.Case.projects()
+  use LiveDebugger.E2E.Case, async: true
 
   @moduletag dev_url: "/"
   @moduletag :dbg_app

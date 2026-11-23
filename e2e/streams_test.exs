@@ -1,5 +1,5 @@
 defmodule LiveDebugger.E2E.StreamsTest do
-  use LiveDebugger.E2E.Case, async: true, parameterize: LiveDebugger.E2E.Case.projects()
+  use LiveDebugger.E2E.Case, async: true
 
   defp create_item_btn(page), do: Page.locator(page, "button#create-item")
   defp create_another_item_btn(page), do: Page.locator(page, "button#create-another-item")

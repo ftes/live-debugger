@@ -34,6 +34,8 @@ defmodule LiveDebugger.E2E.Case do
   end
 
   using opts do
+    opts = Keyword.put_new(opts, :parameterize, quote(do: LiveDebugger.E2E.Case.projects()))
+
     quote do
       use Playwright.Case, unquote(opts)
 
