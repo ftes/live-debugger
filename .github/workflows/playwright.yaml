@@ -8,6 +8,8 @@ on:
   pull_request:
     branches:
       - main
+      # try-playwright-main: CI for the draft PR against upstream-pr
+      - upstream-pr
 
 permissions:
   contents: read
