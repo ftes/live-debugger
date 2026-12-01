@@ -100,7 +100,12 @@ defmodule LiveDebugger.MixProject do
   # playwright_ex needs Elixir 1.18, so the unit tests on older versions go without it
   defp e2e_deps do
     if Version.match?(System.version(), "~> 1.18") do
-      [{:playwright, github: "ftes/playwright_ex", ref: "abd35a1ae9820a0513687132f552790fdb884265", only: :test}]
+      [
+        {:playwright,
+         github: "ftes/playwright_ex",
+         ref: "abd35a1ae9820a0513687132f552790fdb884265",
+         only: :test}
+      ]
     else
       []
     end
