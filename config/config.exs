@@ -93,7 +93,8 @@ if config_env() == :test do
   if Version.match?(System.version(), "~> 1.18") do
     config :playwright, :test,
       base_url: "http://localhost:4005",
-      trace: :retain_on_failure
+      trace: :retain_on_failure,
+      capture_stdout: false
 
     if System.get_env("CI"), do: config(:playwright, :test, workers: 4)
   end
